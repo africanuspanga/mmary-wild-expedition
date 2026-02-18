@@ -2,9 +2,10 @@ import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import { Clock, Check, X, MapPin, ArrowLeft, DollarSign } from "lucide-react"
+import { Clock, Check, X, MapPin, ArrowLeft } from "lucide-react"
 import { supabase } from "@/lib/supabase"
 import { safaris, getSafari } from "@/lib/safaris-data"
+import BookNowButton from "@/components/book-now-button"
 
 interface Props {
   params: { slug: string }
@@ -225,12 +226,12 @@ export default async function ItineraryDetailPage({ params }: Props) {
                     Tanzania
                   </div>
                 </div>
-                <Link
-                  href="/contact"
+                <BookNowButton
                   className="btn-primary w-full text-center"
+                  page={itinerary.title}
                 >
                   Book This Safari
-                </Link>
+                </BookNowButton>
                 <a
                   href="https://wa.me/255750562208?text=Hello!%20I%27m%20interested%20in%20your%20safari%20package."
                   target="_blank"

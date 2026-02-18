@@ -4,6 +4,7 @@ import TrustBadges from "@/components/trust-badges"
 import TopExperiences from "@/components/top-experiences"
 import FeaturedDestinations from "@/components/featured-destinations"
 import WhyChooseUs from "@/components/why-choose-us"
+import GalleryPreview from "@/components/gallery-preview"
 import Testimonials from "@/components/testimonials"
 import CTASection from "@/components/cta-section"
 
@@ -16,6 +17,7 @@ export default function HomePage() {
       <TopExperiences />
       <FeaturedDestinations />
       <WhyChooseUs />
+      <GalleryPreview />
       <Testimonials />
       <CTASection />
     </>

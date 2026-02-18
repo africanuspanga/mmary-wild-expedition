@@ -18,6 +18,10 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
+  icons: {
+    icon: "/Favicon.png",
+    apple: "/Favicon.png",
+  },
   title: {
     default: "Mmary Wild Expedition | Tanzania Safari & Wildlife Adventures",
     template: "%s | Mmary Wild Expedition",

@@ -1,6 +1,6 @@
 import Image from "next/image"
-import Link from "next/link"
 import { ArrowRight } from "lucide-react"
+import BookNowButton from "@/components/book-now-button"
 
 export default function CTASection() {
   return (
@@ -27,13 +27,13 @@ export default function CTASection() {
             and let&apos;s create memories that last a lifetime.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link
-              href="/contact"
+            <BookNowButton
               className="group inline-flex items-center justify-center gap-2 bg-brand-orange hover:bg-brand-orange-dark text-white font-semibold text-base sm:text-lg px-8 sm:px-10 py-4 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-0.5"
+              page="Homepage CTA"
             >
-              Contact Us
+              Book Now
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-            </Link>
+            </BookNowButton>
             <a
               href="https://wa.me/255750562208?text=Hello%20Mmary%20Wild%20Expedition!%20I%27m%20interested%20in%20planning%20a%20safari."
               target="_blank"

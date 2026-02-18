@@ -5,6 +5,7 @@ import { notFound } from "next/navigation"
 import { Check, Calendar, MapPin, ArrowLeft, Compass } from "lucide-react"
 import { supabase } from "@/lib/supabase"
 import { destinations as fallbackDestinations, getDestination as getFallbackDestination } from "@/lib/destinations-data"
+import BookNowButton from "@/components/book-now-button"
 
 interface Props {
   params: { slug: string }
@@ -182,9 +183,12 @@ export default async function DestinationDetailPage({ params }: Props) {
                     <MapPin className="w-4 h-4 text-brand-blue" />
                     Tanzania
                   </div>
-                  <Link href="/contact" className="btn-primary w-full text-center">
+                  <BookNowButton
+                    className="btn-primary w-full text-center"
+                    page={dest.name}
+                  >
                     Plan Your Visit
-                  </Link>
+                  </BookNowButton>
                   <a
                     href="https://wa.me/255750562208?text=Hello!%20I%27m%20interested%20in%20visiting%20this%20destination."
                     target="_blank"
@@ -252,9 +256,9 @@ export default async function DestinationDetailPage({ params }: Props) {
           <p className="text-white/70 text-lg mb-8 max-w-xl mx-auto">
             Contact us today and let us design your perfect Tanzania adventure.
           </p>
-          <Link href="/contact" className="btn-primary text-lg">
+          <BookNowButton className="btn-primary text-lg" page={dest.name}>
             Start Planning
-          </Link>
+          </BookNowButton>
         </div>
       </section>
     </>
