@@ -1,7 +1,13 @@
 import { NextRequest, NextResponse } from "next/server"
-import { Resend } from "resend"
+import nodemailer from "nodemailer"
 
-const resend = new Resend(process.env.RESEND_API_KEY)
+const transporter = nodemailer.createTransport({
+  service: "gmail",
+  auth: {
+    user: process.env.GMAIL_USER,
+    pass: process.env.GMAIL_APP_PASSWORD,
+  },
+})
 
 export async function POST(req: NextRequest) {
   try {
@@ -76,8 +82,8 @@ export async function POST(req: NextRequest) {
       </div>
     `
 
-    await resend.emails.send({
-      from: "Mmary Bookings <bookings@mmaryexpiditions.co.tz>",
+    await transporter.sendMail({
+      from: `"Mmary Bookings" <${process.env.GMAIL_USER}>`,
       to: "mmarywildexpedition@gmail.com",
       replyTo: email,
       subject: `New Booking Inquiry from ${fullName}`,
