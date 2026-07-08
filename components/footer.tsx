@@ -10,6 +10,7 @@ const quickLinks = [
   { label: "Trekking", href: "/trekking" },
   { label: "Zanzibar", href: "/zanzibar" },
   { label: "Gallery", href: "/gallery" },
+  { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
 ]
 

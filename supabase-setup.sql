@@ -39,6 +39,23 @@ create table if not exists destinations (
   updated_at timestamptz default now()
 );
 
+-- 2b. BLOGS TABLE
+create table if not exists blogs (
+  id uuid primary key default gen_random_uuid(),
+  slug text unique not null,
+  title text not null,
+  excerpt text,
+  content text not null,
+  image_url text,
+  category text,
+  author text default 'Mmary Wild Expedition',
+  read_time text default '4 min read',
+  is_published boolean default true,
+  published_at timestamptz default now(),
+  created_at timestamptz default now(),
+  updated_at timestamptz default now()
+);
+
 -- 3. AUTO-UPDATE updated_at
 create or replace function update_updated_at()
 returns trigger as $$
@@ -56,9 +73,14 @@ create trigger destinations_updated_at
   before update on destinations
   for each row execute function update_updated_at();
 
+create trigger blogs_updated_at
+  before update on blogs
+  for each row execute function update_updated_at();
+
 -- 4. RLS POLICIES
 alter table itineraries enable row level security;
 alter table destinations enable row level security;
+alter table blogs enable row level security;
 
 -- Public read
 create policy "Public can read itineraries"
@@ -69,6 +91,10 @@ create policy "Public can read destinations"
   on destinations for select
   using (true);
 
+create policy "Public can read published blogs"
+  on blogs for select
+  using (is_published = true);
+
 -- Service role full access (API routes use service key)
 create policy "Service role full access itineraries"
   on itineraries for all
@@ -76,6 +102,10 @@ create policy "Service role full access itineraries"
 
 create policy "Service role full access destinations"
   on destinations for all
+  using (auth.role() = 'service_role');
+
+create policy "Service role full access blogs"
+  on blogs for all
   using (auth.role() = 'service_role');
 
 -- 5. STORAGE BUCKET

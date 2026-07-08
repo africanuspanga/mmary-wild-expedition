@@ -26,6 +26,7 @@ const navLinks = [
   { label: "Zanzibar", href: "/zanzibar" },
   { label: "Trekking", href: "/trekking" },
   { label: "Gallery", href: "/gallery" },
+  { label: "Blog", href: "/blog" },
 ]
 
 const mobileNavLinks = [
@@ -48,6 +49,7 @@ const mobileNavLinks = [
   { label: "Zanzibar", href: "/zanzibar" },
   { label: "Trekking", href: "/trekking" },
   { label: "Gallery", href: "/gallery" },
+  { label: "Blog", href: "/blog" },
 ]
 
 export default function Header() {

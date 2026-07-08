@@ -2,13 +2,14 @@
 
 import Link from "next/link"
 import { usePathname, useRouter } from "next/navigation"
-import { LayoutDashboard, Map, Compass, LogOut, Menu, X } from "lucide-react"
+import { LayoutDashboard, Map, Compass, Newspaper, LogOut, Menu, X } from "lucide-react"
 import { useState } from "react"
 
 const sidebarLinks = [
   { label: "Dashboard", href: "/admin", icon: LayoutDashboard },
   { label: "Itineraries", href: "/admin/itineraries", icon: Map },
   { label: "Destinations", href: "/admin/destinations", icon: Compass },
+  { label: "Blog Posts", href: "/admin/blogs", icon: Newspaper },
 ]
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
