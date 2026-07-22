@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "Zanzibar Beach Holidays",
   description:
     "Relax on Zanzibar's white sand beaches and crystal clear waters. Enjoy snorkeling, cultural tours, and luxury beach resorts with Mmary Wild Expedition.",
+  alternates: { canonical: "/zanzibar" },
 }
 
 const tours = [

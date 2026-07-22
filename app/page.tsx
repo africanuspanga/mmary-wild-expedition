@@ -1,4 +1,9 @@
+import type { Metadata } from "next"
 import HeroSection from "@/components/hero-section"
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+}
 import IntroSection from "@/components/intro-section"
 import TrustBadges from "@/components/trust-badges"
 import TopExperiences from "@/components/top-experiences"

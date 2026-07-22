@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   title: "Itineraries",
   description:
     "Explore our Tanzania safari itineraries — from 3-day adventures to week-long expeditions across Serengeti, Ngorongoro, Tarangire, Ruaha, and more.",
+  alternates: { canonical: "/itineraries" },
 }
 
 export const revalidate = 60

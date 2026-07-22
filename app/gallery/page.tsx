@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Gallery",
   description:
     "Browse stunning photos from our Tanzania safari adventures, Zanzibar beaches, and Kilimanjaro treks.",
+  alternates: { canonical: "/gallery" },
 }
 
 const images = [

@@ -18,6 +18,7 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.mmarywildexpedition.com"),
   icons: {
     icon: "/Favicon.png",
     apple: "/Favicon.png",
@@ -41,13 +42,39 @@ export const metadata: Metadata = {
     "Mmary Wild Expedition",
   ],
   authors: [{ name: "Mmary Wild Expedition" }],
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
+    url: "https://www.mmarywildexpedition.com",
     siteName: "Mmary Wild Expedition",
     title: "Mmary Wild Expedition | Tanzania Safari & Wildlife Adventures",
     description:
       "Experience unforgettable wildlife safaris, Zanzibar beach escapes, and authentic cultural adventures in Tanzania.",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Leopard resting in a tree on a Tanzania safari",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Mmary Wild Expedition | Tanzania Safari & Wildlife Adventures",
+    description:
+      "Experience unforgettable wildlife safaris, Zanzibar beach escapes, and authentic cultural adventures in Tanzania.",
+    images: ["/og-image.jpg"],
   },
 }
 

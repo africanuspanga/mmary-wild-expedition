@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "About Us",
   description:
     "Learn about Mmary Wild Expedition — a trusted Tanzania-based tour company passionate about sharing Tanzania's wild beauty with the world.",
+  alternates: { canonical: "/about" },
 }
 
 const values = [

@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "Blog",
   description:
     "Safari tips, travel guides, and stories from Tanzania — Serengeti, Ngorongoro, Kilimanjaro, Zanzibar, and beyond.",
+  alternates: { canonical: "/blog" },
 }
 
 // Always fetch fresh from Supabase on every request — this keeps the free-tier

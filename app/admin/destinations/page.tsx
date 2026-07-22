@@ -43,9 +43,9 @@ export default function AdminDestinationsPage() {
 
   return (
     <div>
-      <div className="flex items-center justify-between mb-8">
+      <div className="flex flex-wrap items-center justify-between gap-3 mb-6 sm:mb-8">
         <div>
-          <h1 className="text-2xl font-heading font-bold text-gray-900">Destinations</h1>
+          <h1 className="text-xl sm:text-2xl font-heading font-bold text-gray-900">Destinations</h1>
           <p className="text-gray-500 text-sm mt-1">{items.length} destinations</p>
         </div>
         <Link
@@ -69,13 +69,13 @@ export default function AdminDestinationsPage() {
           <table className="w-full">
             <thead className="bg-gray-50 border-b border-gray-100">
               <tr>
-                <th className="text-left px-6 py-3 text-xs font-semibold text-gray-500 uppercase tracking-wider">
+                <th className="text-left px-4 sm:px-6 py-3 text-xs font-semibold text-gray-500 uppercase tracking-wider">
                   Name
                 </th>
-                <th className="text-left px-6 py-3 text-xs font-semibold text-gray-500 uppercase tracking-wider hidden md:table-cell">
+                <th className="text-left px-4 sm:px-6 py-3 text-xs font-semibold text-gray-500 uppercase tracking-wider hidden md:table-cell">
                   Tagline
                 </th>
-                <th className="text-right px-6 py-3 text-xs font-semibold text-gray-500 uppercase tracking-wider">
+                <th className="text-right px-4 sm:px-6 py-3 text-xs font-semibold text-gray-500 uppercase tracking-wider">
                   Actions
                 </th>
               </tr>
@@ -83,33 +83,33 @@ export default function AdminDestinationsPage() {
             <tbody className="divide-y divide-gray-50">
               {items.map((item) => (
                 <tr key={item.id} className="hover:bg-gray-50 transition-colors">
-                  <td className="px-6 py-4">
+                  <td className="px-4 sm:px-6 py-4">
                     <p className="font-medium text-gray-900 text-sm">{item.name}</p>
                     <p className="text-gray-400 text-xs mt-0.5">{item.slug}</p>
                   </td>
-                  <td className="px-6 py-4 text-sm text-gray-500 hidden md:table-cell">
+                  <td className="px-4 sm:px-6 py-4 text-sm text-gray-500 hidden md:table-cell">
                     {item.tagline}
                   </td>
-                  <td className="px-6 py-4">
+                  <td className="px-4 sm:px-6 py-4">
                     <div className="flex items-center justify-end gap-2">
                       <Link
                         href={`/destinations/${item.slug}`}
                         target="_blank"
-                        className="p-2 text-gray-400 hover:text-brand-blue transition-colors"
+                        className="p-2.5 text-gray-400 hover:text-brand-blue transition-colors"
                         title="View"
                       >
                         <Eye className="w-4 h-4" />
                       </Link>
                       <Link
                         href={`/admin/destinations/${item.id}/edit`}
-                        className="p-2 text-gray-400 hover:text-brand-orange transition-colors"
+                        className="p-2.5 text-gray-400 hover:text-brand-orange transition-colors"
                         title="Edit"
                       >
                         <Edit className="w-4 h-4" />
                       </Link>
                       <button
                         onClick={() => handleDelete(item.id, item.name)}
-                        className="p-2 text-gray-400 hover:text-red-500 transition-colors"
+                        className="p-2.5 text-gray-400 hover:text-red-500 transition-colors"
                         title="Delete"
                       >
                         <Trash2 className="w-4 h-4" />

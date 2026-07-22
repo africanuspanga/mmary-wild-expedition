@@ -70,6 +70,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: dest.name,
     description: dest.description.slice(0, 160),
+    alternates: { canonical: `/destinations/${params.slug}` },
+    openGraph: {
+      title: dest.name,
+      description: dest.description.slice(0, 160),
+      images: [dest.image_url || dest.image || "/og-image.jpg"],
+    },
   }
 }
 

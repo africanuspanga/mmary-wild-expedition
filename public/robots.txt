@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://mmarywildexpedition.com/sitemap.xml

@@ -55,6 +55,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: itinerary.title,
     description: itinerary.description,
+    alternates: { canonical: `/itineraries/${params.slug}` },
+    openGraph: {
+      title: itinerary.title,
+      description: itinerary.description,
+      images: [itinerary.image_url || itinerary.image || "/og-image.jpg"],
+    },
   }
 }
 

@@ -24,7 +24,7 @@ export default function HeroSection() {
         playsInline
         preload="auto"
         className="absolute inset-0 w-full h-full object-cover scale-105"
-        poster="/SERENGETI 1.jpg"
+        poster="/african-leopard-sitting-tree-looking-around-jungle.jpg"
       >
         <source src="/HERO VIDEO/Tourism.mp4" type="video/mp4" />
       </video>

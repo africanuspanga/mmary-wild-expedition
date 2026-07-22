@@ -196,10 +196,7 @@ export default function Testimonials() {
                         <p className="font-heading font-semibold text-brand-blue text-sm">
                           {review.name}
                         </p>
-                        <p className="text-gray-400 text-xs flex items-center gap-1.5">
-                          <span>{review.flag}</span>
-                          {review.country}
-                        </p>
+                        <p className="text-gray-400 text-xs">{review.country}</p>
                       </div>
                     </div>
                   </div>

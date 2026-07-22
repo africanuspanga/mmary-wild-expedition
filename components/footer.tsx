@@ -147,16 +147,8 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="container-custom px-4 py-5 flex flex-col md:flex-row items-center justify-between gap-3 text-sm text-white/50">
           <p>
-            &copy; {new Date().getFullYear()}{" "}
-            <a
-              href="https://www.driftmark.co.tz/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="no-underline text-inherit hover:text-inherit"
-            >
-              Mmary Wild Expedition
-            </a>
-            . All rights reserved.
+            &copy; {new Date().getFullYear()} Mmary Wild Expedition. All rights
+            reserved.
           </p>
           <p>Wild Adventure Begins Here</p>
         </div>

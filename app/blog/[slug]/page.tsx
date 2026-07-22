@@ -41,6 +41,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: blog.title,
     description: blog.excerpt,
+    alternates: { canonical: `/blog/${params.slug}` },
+    openGraph: {
+      type: "article",
+      title: blog.title,
+      description: blog.excerpt,
+      images: [blog.image_url || "/og-image.jpg"],
+    },
   }
 }
 

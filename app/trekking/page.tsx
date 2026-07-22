@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "Mountain Trekking",
   description:
     "Climb Mount Kilimanjaro — Africa's highest peak — and other stunning Tanzanian mountains with experienced guides from Mmary Wild Expedition.",
+  alternates: { canonical: "/trekking" },
 }
 
 const treks = [

@@ -5,8 +5,9 @@ export default function StructuredData() {
     name: "Mmary Wild Expedition",
     description:
       "Trusted Tanzania-based tour company offering unforgettable safari experiences, Zanzibar holidays, cultural tours, and mountain trekking adventures.",
-    url: "https://mmarywildexpedition.com",
-    logo: "https://mmarywildexpedition.com/MMARY LOGO.png",
+    url: "https://www.mmarywildexpedition.com",
+    logo: "https://www.mmarywildexpedition.com/MMARY%20LOGO.png",
+    image: "https://www.mmarywildexpedition.com/og-image.jpg",
     telephone: "+255750562208",
     email: "mmarywildexpedition@gmail.com",
     address: {

@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   title: "Destinations",
   description:
     "Explore Tanzania's most iconic safari destinations — Serengeti, Ngorongoro, Tarangire, Ruaha, Nyerere, Zanzibar, and Mount Kilimanjaro.",
+  alternates: { canonical: "/destinations" },
 }
 
 export const revalidate = 60
