@@ -23,6 +23,18 @@ const destinations = [
   { label: "Mount Kilimanjaro", href: "/destinations/kilimanjaro" },
 ]
 
+const paymentLogos = [
+  { src: "/payment logos/VISA-logo.png", alt: "Visa" },
+  { src: "/payment logos/Mastercard-logo copy.svg", alt: "Mastercard" },
+  { src: "/payment logos/UnionPay_logo.svg.png", alt: "UnionPay" },
+  { src: "/payment logos/Discover logo.png", alt: "Discover" },
+  { src: "/payment logos/M-pesa-logo-removebg-preview.png", alt: "M-Pesa" },
+  { src: "/payment logos/airtel-money-logo.png", alt: "Airtel Money" },
+  { src: "/payment logos/mixx-by-yass-tigo-pesa-400x300.png", alt: "Mixx by Yas" },
+  { src: "/payment logos/halopesa.png", alt: "Halo Pesa" },
+  { src: "/payment logos/selcom.webp", alt: "Selcom" },
+]
+
 export default function Footer() {
   return (
     <footer className="bg-brand-blue text-white">
@@ -139,6 +151,33 @@ export default function Footer() {
                 </a>
               </li>
             </ul>
+          </div>
+        </div>
+      </div>
+
+      {/* We Accept - scrolling payment logos */}
+      <div className="border-t border-white/10">
+        <div className="py-8">
+          <p className="text-center text-white/60 text-xs font-semibold uppercase tracking-widest mb-6">
+            We Accept
+          </p>
+          <div className="overflow-hidden">
+            <div className="flex w-max animate-scroll-left gap-4 pr-4">
+              {[...paymentLogos, ...paymentLogos].map((logo, i) => (
+                <div
+                  key={`${logo.alt}-${i}`}
+                  className="bg-white rounded-lg px-5 py-3 flex items-center justify-center shrink-0"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={encodeURI(logo.src)}
+                    alt={logo.alt}
+                    className="h-8 sm:h-9 w-auto max-w-[110px] object-contain"
+                    loading="lazy"
+                  />
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </div>

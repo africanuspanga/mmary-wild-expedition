@@ -10,7 +10,9 @@ import TopExperiences from "@/components/top-experiences"
 import FeaturedDestinations from "@/components/featured-destinations"
 import WhyChooseUs from "@/components/why-choose-us"
 import GalleryPreview from "@/components/gallery-preview"
-import Testimonials from "@/components/testimonials"
+import GoogleReviews from "@/components/google-reviews"
+import TripAdvisorReviews from "@/components/tripadvisor-reviews"
+import BookingPlatforms from "@/components/booking-platforms"
 import CTASection from "@/components/cta-section"
 
 export default function HomePage() {
@@ -23,7 +25,9 @@ export default function HomePage() {
       <FeaturedDestinations />
       <WhyChooseUs />
       <GalleryPreview />
-      <Testimonials />
+      <GoogleReviews />
+      <TripAdvisorReviews />
+      <BookingPlatforms />
       <CTASection />
     </>
   )
