@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 import Image from "next/image"
-import { MapPin, Phone, Mail, Clock, Send } from "lucide-react"
+import { MapPin, Phone, Mail, Clock, Send, Briefcase } from "lucide-react"
 
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false)
@@ -108,6 +108,27 @@ export default function ContactPage() {
                     <p className="font-semibold text-brand-blue text-sm">Response Time</p>
                     <p className="text-gray-600 text-sm">
                       We reply within 24 hours
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4">
+                  <div className="w-11 h-11 rounded-xl bg-brand-orange/10 flex items-center justify-center shrink-0">
+                    <Briefcase className="w-5 h-5 text-brand-orange" />
+                  </div>
+                  <div>
+                    <p className="font-semibold text-brand-blue text-sm">Careers</p>
+                    <p className="text-gray-600 text-sm">
+                      All official{" "}
+                      <a
+                        href="https://www.cvchapchap.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:text-brand-orange transition-colors"
+                      >
+                        job opportunities
+                      </a>{" "}
+                      with Mmary Wild Expedition, from safari guides to office staff, are shared only through this website.
                     </p>
                   </div>
                 </div>
